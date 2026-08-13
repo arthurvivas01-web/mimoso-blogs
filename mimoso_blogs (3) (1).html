@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mimoso Blogs — Cultura e Tradições</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff7fc;color:#4a2739;line-height:1.7}
+header{background:linear-gradient(135deg,#b52f72,#e06a9b);color:white;padding:28px 7%;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #0002}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:28px;font-weight:800}
+nav a{color:white;text-decoration:none;margin-left:20px;font-weight:bold;font-size:14px}
+nav a:hover{text-decoration:underline}
+.hero{padding:90px 7%;background:linear-gradient(#0006,#0006),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80') center/cover;color:white;text-align:center}
+.hero h1{font-size:clamp(42px,7vw,76px);margin-bottom:10px}
+.hero p{font-size:20px;max-width:700px;margin:auto}
+.container{max-width:1100px;margin:auto;padding:70px 7%}
+.intro{text-align:center}
+.intro h2,.section h2{font-size:36px;color:#b52f72;margin-bottom:15px}
+.intro p{max-width:850px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.card{background:white;border-radius:18px;padding:28px;box-shadow:0 7px 25px #6b39201a;border:1px solid #f0cddd;transition:.25s}
+.card:hover{transform:translateY(-6px)}
+.icon{font-size:42px;margin-bottom:12px}
+.card h3{color:#b52f72;margin-bottom:8px}
+.section{padding:70px 7%}
+.section:nth-child(even){background:#fde8f2}
+.section-inner{max-width:1100px;margin:auto}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.photo{height:330px;border-radius:22px;background-size:cover;background-position:center;box-shadow:0 10px 30px #0002}
+.festa{background-image:url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80')}
+.polenta{background-image:url('https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1200&q=80')}
+.torta{background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80')}
+.source{margin-top:20px;padding:15px;background:#fff;border-left:4px solid #e06a9b;border-radius:8px;overflow-wrap:anywhere;font-size:14px}
+.source a{color:#b52f72}
+.stats{display:flex;gap:15px;flex-wrap:wrap;margin-top:22px}
+.stat{background:#fff;padding:15px 20px;border-radius:12px;text-align:center;box-shadow:0 3px 12px #0001}
+.stat strong{display:block;font-size:24px;color:#c23f7c}
+footer{background:#4a2739;color:white;text-align:center;padding:35px 7%}
+@media(max-width:800px){
+.nav{flex-direction:column}.nav nav a{margin:0 7px;font-size:12px}
+.grid,.feature{grid-template-columns:1fr}
+.hero{padding:65px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">🌿 Mimoso Blogs</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#festa">Festa</a>
+      <a href="#polenta">Polenta</a>
+      <a href="#torta">Torta</a>
+      <a href="#curiosidades">Curiosidades</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <h1>Mimoso Blogs</h1>
+  <p>Conhecendo nossas raízes, tradições, festas e sabores.</p>
+</section>
+
+<section class="container intro">
+  <h2>Introdução</h2>
+  <p>
+    Olá, pessoal! Hoje o Mimoso Blogs traz um conteúdo sobre a cultura capixaba.
+    Vamos conhecer um pouquinho das festas tradicionais e da culinária tão rica
+    do Espírito Santo, além de tradições que fazem parte da identidade da nossa região.
+  </p>
+</section>
+
+<section class="section" id="festa">
+  <div class="section-inner">
+    <div class="feature">
+      <div class="photo festa"></div>
+      <div>
+        <h2>🎉 Festa de Mimoso do Sul</h2>
+        <h3>Uma tradição que atravessa gerações</h3>
+        <p>
+          A Festa de Mimoso do Sul é um dos eventos importantes da região sul do
+          Espírito Santo. Todos os anos, a cidade recebe moradores e visitantes
+          para uma celebração marcada por música, apresentações culturais,
+          gastronomia e muita tradição.
+        </p>
+        <p>
+          Mais do que um momento de diversão, a festa representa a união da
+          comunidade e a valorização da cultura local. É um evento que mantém
+          vivas as raízes da cidade e fortalece a história do município.
+        </p>
+        <div class="source">
+          <strong>🔗 Link sobre a Festa de Mimoso do Sul:</strong><br>
+          <a href="https://www.google.com/gasearch?q=festa%20de%20mimoso%20do%20sul&source=sh/x/gs/m2/5#sv=CBASghcK2hYKBtrZ29IPABLPFgqWAQqTAbrZ29IPjAEKd2h0dHBzOi8vd3d3Lmpvcm5hbGZhdG8uY29tLmJyL2N1bHR1cmEvZmVzdGEtZGUtbWltb3NvLXByb2dyYW1hY2FvLXRlbS1hcnRpc3Rhcy1uYWNpb25haXMtZS1hdHJhY29lcy1sb2NhbGk,NDY3MTg0LmpodG1s" target="_blank">Acessar matéria sobre a Festa de Mimoso do Sul</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="polenta">
+  <div class="section-inner">
+    <div class="feature">
+      <div>
+        <h2>🇮🇹 Festa da Polenta</h2>
+        <h3>Venda Nova do Imigrante</h3>
+        <p>
+          A Festa da Polenta acontece desde 1979 e celebra a cultura dos
+          imigrantes italianos. O evento se tornou uma das manifestações
+          culturais mais conhecidas da região serrana do Espírito Santo.
+        </p>
+        <p>
+          O momento mais famoso é o <strong>Tombo da Polenta</strong>, quando
+          uma enorme quantidade de polenta é preparada e servida ao público.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>1979</strong>Início da festa</div>
+          <div class="stat"><strong>1,5 t</strong>Polenta gigante</div>
+          <div class="stat"><strong>🇮🇹</strong>Cultura italiana</div>
+        </div>
+      </div>
+      <div class="photo polenta"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="torta">
+  <div class="section-inner">
+    <div class="feature">
+      <div class="photo torta"></div>
+      <div>
+        <h2>🥧 Torta Capixaba</h2>
+        <h3>O sabor que representa o Espírito Santo</h3>
+        <p>
+          A torta capixaba é um dos pratos mais tradicionais da culinária do
+          Espírito Santo. É consumida principalmente durante a Semana Santa e
+          faz parte da identidade gastronômica capixaba.
+        </p>
+        <p>
+          A receita tradicional pode reunir ingredientes como bacalhau, camarão,
+          siri e palmito, além de temperos. Tradicionalmente, é preparada na
+          <strong>panela de barro capixaba</strong>, um importante símbolo da
+          cultura do estado.
+        </p>
+        <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+          <div class="card"><div class="icon">🦐</div><h3>Frutos do mar</h3><p>Bacalhau, camarão e siri fazem parte da receita tradicional.</p></div>
+          <div class="card"><div class="icon">🏺</div><h3>Panela de barro</h3><p>Um símbolo importante da culinária e da cultura capixaba.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="curiosidades">
+  <div class="intro">
+    <h2>💡 Curiosidades</h2>
+    <p>Alguns fatos que mostram a diversidade cultural do Espírito Santo.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">🎊</div><h3>Festas tradicionais</h3><p>As festas reúnem música, gastronomia, manifestações culturais e momentos de convivência entre moradores e visitantes.</p></div>
+    <div class="card"><div class="icon">🇮🇹</div><h3>Imigração italiana</h3><p>A presença de imigrantes italianos marcou a cultura de várias cidades do Espírito Santo, influenciando festas, culinária e costumes.</p></div>
+    <div class="card"><div class="icon">🍲</div><h3>Culinária capixaba</h3><p>A gastronomia do estado reúne ingredientes e tradições que ajudam a preservar a história e a identidade regional.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner intro">
+    <h2>Conclusão</h2>
+    <p>
+      Então, galera, essa foi mais uma publicação do Mimoso Blogs, mostrando
+      o quão rica é a nossa história e a importância de conhecermos nossas
+      origens, das festas que participamos e das comidas que provamos.
+      Muitas vezes não sabemos de onde vêm essas tradições, mas conhecer suas
+      origens enriquece ainda mais a nossa experiência.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h2>🌿 Mimoso Blogs</h2>
+  <p>Um trabalho escolar sobre cultura, tradições e identidade regional.</p>
+  <p style="margin-top:10px;opacity:.75">Mimoso do Sul • Espírito Santo • 2026</p>
+</footer>
+
+</body>
+</html>
